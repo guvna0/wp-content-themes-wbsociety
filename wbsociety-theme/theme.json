@@ -1,0 +1,50 @@
+{
+    "version": 2,
+    "settings": {
+      "appearanceTools": true,
+      "layout": {
+        "contentSize": "760px",
+        "wideSize": "1200px"
+      },
+      "spacing": {
+        "units": ["px", "rem", "vh", "vw", "%"],
+        "spacingSizes": [
+          { "slug": "xs", "size": "0.75rem", "name": "XS" },
+          { "slug": "s", "size": "1rem", "name": "S" },
+          { "slug": "m", "size": "1.5rem", "name": "M" },
+          { "slug": "l", "size": "2rem", "name": "L" },
+          { "slug": "xl", "size": "3rem", "name": "XL" }
+        ]
+      },
+      "color": {
+        "palette": [
+          { "slug": "base", "color": "#0B0F14", "name": "Base" },
+          { "slug": "surface", "color": "#111827", "name": "Surface" },
+          { "slug": "text", "color": "#E5E7EB", "name": "Text" },
+          { "slug": "muted", "color": "#9CA3AF", "name": "Muted" },
+          { "slug": "brand", "color": "#7C3AED", "name": "Brand" }
+        ]
+      },
+      "typography": {
+        "fontFamilies": [
+          { "slug": "system", "fontFamily": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Inter,Arial,sans-serif", "name": "System" }
+        ]
+      }
+    },
+    "styles": {
+      "typography": {
+        "fontFamily": "var(--wp--preset--font-family--system)",
+        "lineHeight": "1.6"
+      },
+      "color": {
+        "background": "var(--wp--preset--color--base)",
+        "text": "var(--wp--preset--color--text)"
+      },
+      "elements": {
+        "link": {
+          "color": { "text": "var(--wp--preset--color--text)" }
+        }
+      }
+    }
+  }
+  
